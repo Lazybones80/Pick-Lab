@@ -1,1 +1,1 @@
-# Alternate-Picking
+# Pick-Lab
